@@ -21,7 +21,7 @@ gem 'jbuilder'
 # gem "bcrypt", "~> 3.1.7"
 
 gem 'faraday'
-gem 'public_suffix', '~> 6.0.2'
+gem 'public_suffix', '~> 7.1.0'
 gem 'net-imap', '~> 0.5.8'
 gem 'psych', '~> 5.2.4'
 
